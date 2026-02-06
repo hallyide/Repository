@@ -27,4 +27,5 @@ Flight::route('POST /api/messages/send', ['MessageController', 'sendMessage']);
 
 Flight::route('GET /api/users', ['MessageController', 'getUsers']);
 Flight::route('POST /api/conversations/start', ['MessageController', 'startConversation']);
+Flight::route('POST /api/conversations/e', ['MessageController', 'a']);
 
